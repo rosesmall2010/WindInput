@@ -190,4 +190,4 @@ GPL 许可证授予您使用、修改与分发源代码的权利，但不包括�
 
 ## 相关项目
 
-- [WindInput-Go](https://github.com/huanfeng/WindInput-Go) — 清风输入法的前身（Go 实现），本项目由其移植重写而来
+- [WindInput-Go](https://github.com/huanfeng/WindInput-Go) — 清风输入法的前身（Go 实现），本项目由其移植重写而
